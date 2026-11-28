@@ -1,37 +1,24 @@
-### Hi there 👋
+<a href="https://pronoyux.in"><img src="portfolio.jpg" alt="My portfolio at pronoyux.in: a postcard, polaroids and a cup of chai on a desk, with the Himalayas behind" width="100%"></a>
 
-<!--
-**pronoy06/pronoy06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I'm Pronoy
 
-Here are some ideas to get you started:
+I'm a product designer from Siliguri, India. I work as a Product Design Consultant at **Brand Context**, where I've designed for clients like **Google**, **Sony** and **HTC VIVE**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-# 💫 About Me:
-🔭 I’m a B-tech CSE student<br>👯 I’m looking to collaborate on new projects<br>🌱 I’m currently learning Web Development<br>
+I like taking a design past Figma and into the browser. My portfolio is the proof: I designed it in Figma and built it from scratch, no templates or site builders. [The code is here.](https://github.com/pronoy06/portfolio)
 
+I'd rather be in the hills.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/__pronoy__06) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pronoy-sharma) 
+### What I do
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobeillustrator-%23FF9A00.svg?style=for-the-badge&logo=adobeillustrator&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=pronoy06&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=pronoy06&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=pronoy06&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+- Product and UX design for web and mobile
+- Interaction and motion design
+- Turning designs into working front end prototypes
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+### What I use
 
----
-[![](https://visitcount.itsvg.in/api?id=pronoy06&icon=2&color=0)](https://visitcount.itsvg.in)
+Figma · HTML, CSS and JavaScript · Vite · Claude Code · Codex · GitHub · Vercel
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Say hello
+
+**Portfolio:** [pronoyux.in](https://pronoyux.in) (there's a post box on it, you can write me a postcard)
+**LinkedIn:** [linkedin.com/in/pronoy-sharma](https://www.linkedin.com/in/pronoy-sharma/)
