@@ -2,7 +2,7 @@
 
 ## Hi, I'm Pronoy
 
-I'm a product designer from Siliguri, India. I work as a Product Design Consultant at **Brand Context**, where I've designed for clients like **Google**, **Sony** and **HTC VIVE**.
+I'm a product designer from India. I work as a Product Design Consultant at **Brand Context**, where I've designed for clients like **Google**, **Sony** and **HTC VIVE**.
 
 I like taking a design past Figma and into the browser. My portfolio is the proof: I designed it in Figma and built it from scratch, no templates or site builders. [The code is here.](https://github.com/pronoy06/portfolio)
 
